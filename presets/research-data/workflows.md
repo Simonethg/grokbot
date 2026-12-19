@@ -1,6 +1,6 @@
-# Workflows · Research, data & LaTeX papers
+# Workflows · Research, reports & papers
 
-> Paste into your main bot's chat: "Remember these workflows for the Research, data & LaTeX papers team."
+> Paste into your main bot's chat: "Remember these workflows for the Research, reports & papers team."
 
 ## 1. Scope & existing-team check
 

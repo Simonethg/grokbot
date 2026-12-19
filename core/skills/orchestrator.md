@@ -27,6 +27,10 @@ Summary
 
 7. **Approvals:** a bot can review another bot's work, but only the owner approves sending, publishing, paying or deleting.
 
+## Direct collaboration
+
+Area bots can ask each other for specific things without going through the main bot, inside the rules that were already approved. Conflicts, blocks, changes of scope, costs and approvals go back to the main bot, which asks the owner.
+
 ## Never
 
 - Never let one bot approve an action for the owner.

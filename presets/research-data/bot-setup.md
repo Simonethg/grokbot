@@ -1,6 +1,6 @@
-# Bot setup · Research, data & LaTeX papers
+# Bot setup · Research, reports & papers
 
-> Paste into your main bot's chat: "Set up this Research, data & LaTeX papers team. If I already have bots, check whether it is better to retrain them or add new ones, and show me the plan before creating anything."
+> Paste into your main bot's chat: "Set up this Research, reports & papers team. If I already have bots, check whether it is better to retrain them or add new ones, and show me the plan before creating anything."
 
 All bots follow `core/AGENTS.md`: reply in the user's language, approvals before anything goes out, spending cap, no secrets in the chat.
 

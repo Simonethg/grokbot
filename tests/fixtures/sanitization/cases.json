@@ -1,0 +1,454 @@
+{
+  "note": "Every secret here is fake and stored in parts, so no scanner finds one in the repository. The test joins the parts in a temporary folder. {\"random\": n} becomes n made-up characters.",
+  "positive": [
+    {
+      "id": "email",
+      "rule": "email",
+      "file": "a.md",
+      "parts": [
+        "Write to ana",
+        "@",
+        "example.com"
+      ]
+    },
+    {
+      "id": "phone",
+      "rule": "phone",
+      "file": "a.md",
+      "parts": [
+        "Call 555",
+        " 0100 ",
+        "1234"
+      ]
+    },
+    {
+      "id": "phone-international",
+      "rule": "phone-international",
+      "file": "a.md",
+      "parts": [
+        "Call +",
+        "54 11 5550",
+        " 1234"
+      ]
+    },
+    {
+      "id": "ip",
+      "rule": "ip-address",
+      "file": "a.md",
+      "parts": [
+        "Server at 203.0",
+        ".113",
+        ".7"
+      ]
+    },
+    {
+      "id": "wallet-hex",
+      "rule": "wallet",
+      "file": "a.md",
+      "parts": [
+        "Pay to 0",
+        "x",
+        "00aa11bb22cc33dd"
+      ]
+    },
+    {
+      "id": "wallet-base58",
+      "rule": "wallet-base58",
+      "file": "a.md",
+      "parts": [
+        "Pay to ",
+        "So1",
+        {
+          "random": 40
+        }
+      ]
+    },
+    {
+      "id": "private-key",
+      "rule": "private-key",
+      "file": "a.md",
+      "parts": [
+        "-----BEGIN",
+        " PRIVATE",
+        " KEY-----"
+      ]
+    },
+    {
+      "id": "github",
+      "rule": "token",
+      "file": "a.md",
+      "parts": [
+        "gh",
+        "p_",
+        {
+          "random": 36
+        }
+      ]
+    },
+    {
+      "id": "gitlab",
+      "rule": "token",
+      "file": "a.md",
+      "parts": [
+        "gl",
+        "pat-",
+        {
+          "random": 20
+        }
+      ]
+    },
+    {
+      "id": "xai",
+      "rule": "token",
+      "file": "a.md",
+      "parts": [
+        "xa",
+        "i-",
+        {
+          "random": 40
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "rule": "token",
+      "file": "a.md",
+      "parts": [
+        "sk_",
+        "live_",
+        {
+          "random": 24
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "rule": "token",
+      "file": "a.md",
+      "parts": [
+        "12345",
+        "6789:A",
+        "A",
+        {
+          "random": 33
+        }
+      ]
+    },
+    {
+      "id": "jwt",
+      "rule": "jwt",
+      "file": "a.md",
+      "parts": [
+        "ey",
+        "J",
+        {
+          "random": 20
+        },
+        ".",
+        {
+          "random": 20
+        },
+        ".",
+        {
+          "random": 20
+        }
+      ]
+    },
+    {
+      "id": "slack-webhook",
+      "rule": "webhook",
+      "file": "a.md",
+      "parts": [
+        "https://hooks.sl",
+        "ack.com/services/",
+        "T0/B0/",
+        {
+          "random": 24
+        }
+      ]
+    },
+    {
+      "id": "url-credentials",
+      "rule": "url-credentials",
+      "file": "a.md",
+      "parts": [
+        "postgres://ana",
+        ":",
+        {
+          "random": 12
+        },
+        "@",
+        "db/app"
+      ]
+    },
+    {
+      "id": "env-style-key",
+      "rule": "secret-assignment",
+      "file": "a.md",
+      "parts": [
+        "OPENAI_API",
+        "_KEY",
+        "=",
+        {
+          "random": 24
+        }
+      ]
+    },
+    {
+      "id": "env-style-password",
+      "rule": "secret-assignment",
+      "file": "a.md",
+      "parts": [
+        "DB_PASS",
+        "WORD",
+        "=",
+        {
+          "random": 14
+        }
+      ]
+    },
+    {
+      "id": "json-password",
+      "rule": "secret-assignment",
+      "file": "a.json",
+      "parts": [
+        "{\"pass",
+        "word\"",
+        ": \"",
+        {
+          "random": 14
+        },
+        "\"}"
+      ]
+    },
+    {
+      "id": "mac-path",
+      "rule": "local-path",
+      "file": "a.md",
+      "parts": [
+        "See /Us",
+        "ers/ana/notes"
+      ]
+    },
+    {
+      "id": "windows-path",
+      "rule": "local-path",
+      "file": "a.md",
+      "parts": [
+        "See C:",
+        "\\Us",
+        "ers\\ana\\notes"
+      ]
+    },
+    {
+      "id": "id-document",
+      "rule": "id-document",
+      "file": "a.md",
+      "parts": [
+        "DN",
+        "I ",
+        "12"
+      ]
+    },
+    {
+      "id": "drive-link",
+      "rule": "drive-share-link",
+      "file": "a.md",
+      "parts": [
+        "https://drive.goo",
+        "gle.com/file/d/",
+        {
+          "random": 20
+        }
+      ]
+    },
+    {
+      "id": "private-name",
+      "rule": "private-name",
+      "file": "a.md",
+      "private_names": [
+        "acmesecret"
+      ],
+      "parts": [
+        "Work for AcmeSecret this week"
+      ]
+    },
+    {
+      "id": "private-name-in-file-name",
+      "rule": "private-name",
+      "file": "acmesecret-plan.md",
+      "private_names": [
+        "acmesecret"
+      ],
+      "parts": [
+        "Nothing here"
+      ]
+    },
+    {
+      "id": "shell-script",
+      "rule": "token",
+      "file": "run.sh",
+      "parts": [
+        "gh",
+        "p_",
+        {
+          "random": 36
+        }
+      ]
+    },
+    {
+      "id": "latex",
+      "rule": "token",
+      "file": "paper.tex",
+      "parts": [
+        "gh",
+        "p_",
+        {
+          "random": 36
+        }
+      ]
+    },
+    {
+      "id": "no-extension",
+      "rule": "token",
+      "file": "Dockerfile",
+      "parts": [
+        "gh",
+        "p_",
+        {
+          "random": 36
+        }
+      ]
+    },
+    {
+      "id": "not-utf8",
+      "rule": "token",
+      "file": "latin.txt",
+      "encoding": "latin-1",
+      "parts": [
+        "contraseña gh",
+        "p_",
+        {
+          "random": 36
+        }
+      ]
+    },
+    {
+      "id": "nested-env-file",
+      "rule": "blocked-file",
+      "file": "app/.env",
+      "parts": [
+        "A=1"
+      ]
+    },
+    {
+      "id": "token-file-with-spaces",
+      "rule": "blocked-file",
+      "file": "my token file.txt",
+      "parts": [
+        "x"
+      ]
+    },
+    {
+      "id": "video",
+      "rule": "blocked-file",
+      "file": "docs/class.mp4",
+      "parts": [
+        "x"
+      ]
+    },
+    {
+      "id": "private-folder",
+      "rule": "blocked-file",
+      "file": "privado/notes.md",
+      "parts": [
+        "x"
+      ]
+    },
+    {
+      "id": "tool-recommended",
+      "rule": "not-recommended-tool",
+      "file": "a.md",
+      "parts": [
+        "Connect WhatsApp with Bail",
+        "eys"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "placeholder",
+      "file": "a.md",
+      "parts": [
+        "Password: [FILL: where it is stored]. Email: [FILL: your email]"
+      ]
+    },
+    {
+      "id": "dates",
+      "file": "a.md",
+      "parts": [
+        "From 2026-12-18 to 18-12-2026"
+      ]
+    },
+    {
+      "id": "versions-and-sizes",
+      "file": "a.md",
+      "parts": [
+        "Version 8.30.1, 1080 × 1920, USD 8,000, 16 of 551"
+      ]
+    },
+    {
+      "id": "commit-hash",
+      "file": "a.yml",
+      "parts": [
+        "uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
+      ]
+    },
+    {
+      "id": "localhost",
+      "file": "a.md",
+      "parts": [
+        "Open http://127.0.0.1:8080 or 0.0.0.0"
+      ]
+    },
+    {
+      "id": "advice",
+      "file": "a.md",
+      "parts": [
+        "Never paste your password, API key or token into the chat."
+      ]
+    },
+    {
+      "id": "handle",
+      "file": "a.md",
+      "parts": [
+        "Follow @SimonethG on https://github.com/Simonethg/grokbot"
+      ]
+    },
+    {
+      "id": "example-env-file",
+      "file": ".env.example",
+      "parts": [
+        "API_KEY="
+      ]
+    },
+    {
+      "id": "tool-discouraged",
+      "file": "a.md",
+      "parts": [
+        "Do not use Bail",
+        "eys"
+      ]
+    },
+    {
+      "id": "part-of-a-longer-word",
+      "file": "a.md",
+      "private_names": [
+        "mele"
+      ],
+      "parts": [
+        "Camelelon is not a private name"
+      ]
+    }
+  ]
+}

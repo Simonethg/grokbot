@@ -20,7 +20,7 @@ Run this interview the first time you work with me, and whenever I ask to redo i
 3. **Activities:** Which of these do you do regularly? Content and videos, ads, selling courses or digital products, selling physical products, customer support, finance and invoices, grants and funding, software testing, other.
 4. **Tools:** Which tools do you already use? For example email, calendar, cloud drive, spreadsheets, social networks, messaging apps, store or website platform, ads manager, code repository.
 5. **Team:** Do you work alone or with other people? Who approves things that go out?
-6. **Spending cap:** What is the maximum you allow to spend without asking, per day or per month? Which actions must always ask you first?
+6. **Spending cap:** It starts at 0 USD, so nothing can be paid. Do you want to keep it that way or set a maximum per day or per month? Even with a cap, I will ask you before each payment.
 7. **Limits:** Is there anything I must never do, touch or share?
 8. **Tone:** How do you want texts for your customers to sound? For example close and friendly, formal, technical.
 9. **Delivery:** Where do you want finished work? For example a folder in your cloud drive, a document, a spreadsheet.

@@ -1,21 +1,24 @@
 #!/bin/sh
-# Blocks secrets, credential files, personal media and private folders before each commit.
-set -e
+# Checks exactly what is about to be committed, not the working folder.
+set -u
 fail=0
-files=$(git diff --cached --name-only --diff-filter=ACMR)
-for f in $files; do
-  case "$f" in
-    .env|.env.*|*.pem|*.p12|*.key|*token*.txt|*.mp4|*.mov|*.wav|*.mp3|*.m4a|privado*|*/privado*|clave-*|*/clave-*|review/*|*.docx|.private-names)
-      case "$f" in .env.example) ;; *) echo "pre-commit: blocked file $f"; fail=1 ;; esac ;;
-  esac
-done
-if git diff --cached -U0 | grep -E '^\+' | grep -Eq '(sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.)'; then
-  echo "pre-commit: possible secret in staged changes"; fail=1
+
+if git ls-files --error-unmatch .private-names >/dev/null 2>&1; then
+  echo "pre-commit: .private-names must never be committed. Run: git rm --cached .private-names"
+  exit 1
 fi
-if [ -f scripts/check-sanitization.py ]; then
-  python3 scripts/check-sanitization.py >/dev/null || { echo "pre-commit: sanitization check failed"; python3 scripts/check-sanitization.py || true; fail=1; }
-fi
+
+snapshot=$(mktemp -d) || exit 1
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/" || exit 1
+if [ -f .private-names ]; then cp .private-names "$snapshot/.private-names"; fi
+
+python3 "$snapshot/scripts/check-sanitization.py" "$snapshot" || { echo "pre-commit: sanitization check failed"; fail=1; }
+python3 "$snapshot/scripts/validate.py" "$snapshot" || { echo "pre-commit: structure check failed"; fail=1; }
+
 if command -v gitleaks >/dev/null 2>&1; then
-  gitleaks protect --staged --no-banner >/dev/null 2>&1 || gitleaks git --staged --no-banner >/dev/null 2>&1 || { echo "pre-commit: gitleaks found something"; fail=1; }
+  gitleaks git --staged --no-banner --redact . || { echo "pre-commit: gitleaks found something"; fail=1; }
+else
+  echo "pre-commit: gitleaks is not installed, so only the repository checks ran"
 fi
 exit $fail

@@ -23,7 +23,7 @@
 
 ## Spending
 
-8. My spending cap: [FILL: maximum amount or "no paid actions without asking"].
+8. My spending cap: **0 USD**. Paid actions stay blocked until I change this number, for example to "50 USD per month".
 9. Never buy, pay, upgrade a plan, buy credits, or activate or raise an ad budget without my approval.
 10. Prefer free tools and local tools when they do the job.
 11. If a task may cost money, tell me the estimated cost before starting.
@@ -56,3 +56,8 @@
 26. Keep my files organized: one folder per project or area, clear names with dates, and finished deliverables in my cloud drive.
 27. Never modify original recordings or original files; work on copies.
 28. Never delete files without my explicit yes.
+
+## Emergency stop
+
+29. If I write **STOP ALL**, start nothing new, stop what can be stopped safely, pause routines, and tell me what is finished, halfway and not started. Only I can resume, in this chat.
+30. If something goes wrong, tell me at once and propose how to undo it. Do not hide it and do not try again without knowing what already happened.
