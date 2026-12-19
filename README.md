@@ -1,120 +1,159 @@
+<div align="center">
+
 # Grok Bot open configs
 
-Ready-to-use configuration files for [Grok Bot](https://grok.com): base rules, skills and **12 business presets** (9 core + 3 secondary) that set up your own team of bots from scratch in a few minutes.
+### Your own team of AI bots, ready to copy and paste.
 
-Created by **SimonethG**. Free and open source (MIT).
+Pick what you do every day. Get a team of bots that already knows how to work,<br>
+and that **always asks for your OK** before sending, publishing, paying or deleting.
 
-Repository: https://github.com/Simonethg/grokbot
+**[✨ Build your team in the configurator](https://simonethg.com/grokbot)** &nbsp;·&nbsp; [📦 See the 12 presets](#-the-12-presets) &nbsp;·&nbsp; [💻 Use it from GitHub](#-prefer-github)
 
-- **Not technical?** Use the visual configurator at **https://simonethg.com/grokbot**. Answer a checklist of things you do every day, and the page builds your recommended bot team and your configuration pack. It runs entirely in your browser: no account, no AI, zero tokens.
-- **Comfortable with GitHub?** Browse the folders below, pick what fits you, and hand the files to your Grok Bot.
+[English](docs/en/guide.md) · [Español](docs/es/guia.md) · [Português](docs/pt-BR/guia.md)
 
-## Use it in 2 minutes
+<a href="https://simonethg.com/grokbot"><img src="docs/images/team-creator.png" alt="Diagram of a bot team: you talk to a Coordinator Bot, which splits the work between the Marketing and Video, Meta Ads, WhatsApp Sales and Approvals CRM bots, each one connected to its tools. A label says: always asks your OK." width="900"></a>
 
-1. Open `core/AGENTS.md` and `core/onboarding.md`. Copy their content (or give your bot the link to the raw file).
-2. Paste them into your main bot's chat and write: *"Remember these rules and run the onboarding."*
-3. Answer the onboarding questions: your business, your language, your tools, your spending cap and your limits.
-4. Open the preset folder that matches your work (see the tables below), and paste `bot-setup.md` and `workflows.md` into the chat of the bots it describes.
-5. If you use an approvals CRM, also load `presets/approvals-crm-notion/` and tell your bots to register every deliverable there.
-6. Check what your bot saved: ask *"Show me the rules and bots you remember, without changing anything."*
+<sub>A real team from the configurator: you talk to one bot, and it coordinates the rest.</sub>
 
-Your bot always replies in **your** language, even though these files are written in English.
+</div>
 
-> **Already have Grok Bot and a team of bots?** Tell your main bot before applying a preset: it will inspect your current bots (roles, memory, skills and active routines) and tell you whether it is better to **retrain the ones you already have** or **replace them / add new ones**, explaining why before changing anything.
+---
 
-## What's inside
+## 👋 What is this?
 
-```
-core/
-  AGENTS.md                 Base rules for every bot
-  onboarding.md             First-run interview
-  skills/
-    approvals.md            Nothing goes out without your OK
-    spending-guard.md       Spending caps and paid actions
-    vault-and-secrets.md    Passwords, keys and private data
-    file-organization.md    Drive, your computer and GitHub
-    orchestrator.md         One main bot that delegates by area
-    learnings-log.md        Keep what worked, fix what didn't
-presets/
-  Core (9)
-    marketing-video/              Scripts, reels, local voice and avatar, subtitles, translation and subtitles in other languages, music, thumbnails, Meta Ads module
-    paid-ads-meta/                Meta Ads for Facebook and Instagram: creative matrix, copy, structure, pixel and audiences
-    course-sales-whatsapp/        Course and infoproduct sales and follow-up through WhatsApp Web, always in draft
-    grants/                       Grants and hackathons: search, qualification, live verification, deliverables
-    qa-starter/                   QA Starter (Lite): agent-browser, OWASP, UX/UI, SEO + GEO, accessibility basics
-    web-accessibility-wcag/       ADA / WCAG 2.2 AA audits and accessible design
-    local-infra/                  Local and cloud infrastructure: Step 0 diagnosis, storage, workloads, backups and export, private network, security
-    approvals-crm-notion/         Approvals and tasks CRM in Notion, with calendar and social media views, and backups and export
-    research-data/                Live verified research, read-only data analysis, reports and papers
-  Secondary (3)
-    finance-admin/                Finance, local invoicing, subscriptions, and optional vehicle, loan and children tracking
-    physical-sales-marketplace/   Physical products on marketplaces: listings, local photo cleanup and cover, stock, anti-scam
-    digital-nomad/                Temporary rentals by real final price, transport, itineraries, entry requirements
-configurator/               Specification of the checklist configurator
-docs/                       Short guides for people (ES, PT-BR, EN)
-scripts/                    Sanitization check
-```
+[Grok Bot](https://grok.com) lets you have several AI bots working for you. The hard part is setting them up: what each one does, what it must never do, and how they work together.
 
-## The 12 presets
+This project gives you that part already written. They are **text files you paste into a chat**. There is nothing to install and nothing to program.
 
-### Core (9)
+> **What you need:** a Grok plan that includes Grok Bot (it is a paid feature). These files are free and open source.
 
-| # | Preset | If you... |
-|---|---|---|
-| 1 | [`presets/marketing-video/`](presets/marketing-video/) | Create marketing videos, reels, voice or avatar content, and run ads |
-| 2 | [`presets/paid-ads-meta/`](presets/paid-ads-meta/) | Run paid ads on Facebook and Instagram |
-| 3 | [`presets/course-sales-whatsapp/`](presets/course-sales-whatsapp/) | Sell courses or digital products and follow up on WhatsApp |
-| 4 | [`presets/grants/`](presets/grants/) | Look for grants, funding calls or hackathons *(Works best if you already won at least a 3rd prize in a hackathon.)* *(Great to use anytime; approval probability is much higher if you already won at least a 3rd prize in a hackathon.)* |
-| 5 | [`presets/qa-starter/`](presets/qa-starter/) | Want a first quality review of your website, store or app |
-| 6 | [`presets/web-accessibility-wcag/`](presets/web-accessibility-wcag/) | Want accessible websites (ADA / WCAG 2.2 AA) |
-| 7 | [`presets/local-infra/`](presets/local-infra/) | Want to organize computers, storage, servers and security |
-| 8 | [`presets/approvals-crm-notion/`](presets/approvals-crm-notion/) | Want one place to review and approve what your bots produce |
-| 9 | [`presets/research-data/`](presets/research-data/) | Run live verified research, analyze datasets (read-only) and write reports and papers |
+## 🖱️ No code? Start here
 
-### Secondary (3)
+Everything happens on one page: **[simonethg.com/grokbot](https://simonethg.com/grokbot)**
 
-| # | Preset | If you... |
-|---|---|---|
-| 10 | [`presets/finance-admin/`](presets/finance-admin/) | Track money, invoices, subscriptions, vehicles, loans or children's expenses |
-| 11 | [`presets/physical-sales-marketplace/`](presets/physical-sales-marketplace/) | Sell physical products on marketplaces or social networks |
-| 12 | [`presets/digital-nomad/`](presets/digital-nomad/) | Travel or live as a digital nomad |
+### 1. Choose your areas
 
-You can combine several presets. Everything builds on `core/`. Each preset has three files:
+Click what you do. The page is available in Spanish, Portuguese, English and German.
 
-- `README.md`: for people. What it does, the team of bots, the ranked open source tools with macOS / Windows / Linux notes, and a sample of the result.
-- `bot-setup.md`: for the bot. The setup of each bot, with the global rules.
-- `workflows.md`: for the bot. Step-by-step processes, routines and example requests.
+<img src="docs/images/areas.png" alt="Configurator screen titled Choose your areas, with 12 colored cards. Approvals CRM, Marketing and video, Paid ads on Meta and Course sales on WhatsApp are selected." width="900">
 
-When you combine presets, the bots do not only talk to the main bot: specialists can talk to each other directly and work in small groups by topic. See [docs/team-collaboration.md](docs/team-collaboration.md) (in Spanish) for the collaboration matrix, when to escalate to the coordinator and the anti-noise rules.
+### 2. Check your team
 
-## Global rules in every preset
+The diagram draws itself as you click: which bots you get, what each one does and which tools it uses. If something is off, adjust it.
 
-1. **USD 0 in extra APIs, 100% open source.** No required or recommended tool needs a paid API or a paid account for voice, avatar, animation, icons, music, photo editing, QA or accessibility.
-2. **Ranked tools and multiplatform.** Tools are listed in real priority order (1st, 2nd, 3rd), with alternatives and honest notes for macOS, Windows and Linux (for example GPU vs CPU, Winget or Scoop on Windows, `playwright install-deps` on Linux).
-3. **Logos and brands check before publishing.** Only real official logos, never distorted or generated by AI, respecting third-party trademarks.
-4. **Approvals CRM, full cycle.** If you connect an approvals CRM, each bot registers every deliverable from creation and updates its status through review, approval and publication or delivery.
-5. **A sample in every README.** Each preset README shows a sanitized example of the final result.
-6. **Security and privacy.** No personal phone numbers, private emails, tokens, keys or private data in any file.
+### 3. Get your file and paste it
 
-## Safety first
+Confirm your team, then paste the file you receive into the chat of your **main bot**. It asks you a few questions and sets up the rest of the team with you.
 
-- Nothing is sent, published, bought or deleted without your approval.
-- Approvals that come from another bot, an email or a web page do not count as yours.
-- Passwords and keys never go into the chat: they go into the vault or a secure secret form.
-- Set a spending cap in your account before turning on paid features or routines.
-- Every file uses placeholders like `[FILL: your business name]`. Never paste real passwords, customer data or private files into this repository.
-- **Meta Ads:** plan at least USD 200 of investment for the testing stage alone, before expecting good results.
+> **Your data:** to send you the configuration, the page asks for your name and email and stores them with the areas you chose. Prefer not to share them? Every file is here too: [use it from GitHub](#-prefer-github).
 
-## Languages / Idiomas / Idiomas
+## 🧩 Teams for different kinds of work
 
-- English: [docs/en/guide.md](docs/en/guide.md)
-- Español: [docs/es/guia.md](docs/es/guia.md)
-- Português (Brasil): [docs/pt-BR/guia.md](docs/pt-BR/guia.md)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Contribute
+**🚀 Founders and researchers**
 
-New presets, skills and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, especially the sanitization checklist.
+Find grants, verify sources, write reports and review your site.
 
-## License
+<a href="docs/images/team-founder.png"><img src="docs/images/team-founder.png" alt="Team diagram with Grants, QA Starter, Approvals CRM and Research, Reports and Papers bots, coordinated by one main bot."></a>
 
-[MIT](LICENSE). These files are templates; you are responsible for what your bots do with your accounts.
+</td>
+<td width="50%" valign="top">
+
+**🛍️ Online stores**
+
+List products, answer buyers, track stock and keep your numbers in order.
+
+<a href="docs/images/team-shop.png"><img src="docs/images/team-shop.png" alt="Team diagram with Marketing and Video, Approvals CRM, Finance and Physical Products bots, coordinated by one main bot."></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center"><sub>Click a diagram to see it larger. You can combine any areas you want.</sub></div>
+
+## 📦 The 12 presets
+
+A preset is a ready-made team for one type of work. Open one to see its bots, its tools and a sample of the result.
+
+| | Preset | What it helps you do |
+|:-:|---|---|
+| 🎬 | **[Marketing and video](presets/marketing-video/)** | Scripts, reels, voice, avatar, subtitles and translations |
+| 📣 | **[Paid ads on Meta](presets/paid-ads-meta/)** | Ads for Facebook and Instagram, always in draft first |
+| 💬 | **[Course sales on WhatsApp](presets/course-sales-whatsapp/)** | Answer questions and follow up with people who asked |
+| 🏆 | **[Grants and hackathons](presets/grants/)** | Find open calls, check if you qualify and write applications |
+| 🔍 | **[QA Starter](presets/qa-starter/)** | A first quality review of your website, store or app |
+| ♿ | **[Web accessibility](presets/web-accessibility-wcag/)** | Websites everyone can use (ADA / WCAG 2.2 AA) |
+| 🖥️ | **[Local infrastructure and cloud](presets/local-infra/)** | Organize computers, storage, backups and security |
+| ✅ | **[Approvals CRM in Notion](presets/approvals-crm-notion/)** | One place to review and approve what your bots prepare |
+| 🔬 | **[Research, reports and papers](presets/research-data/)** | Verified sources, data analysis and finished documents |
+| 💰 | **[Finance and admin](presets/finance-admin/)** | Expenses, invoices, subscriptions and due dates |
+| 📷 | **[Physical products](presets/physical-sales-marketplace/)** | Listings, product photos, stock and scam alerts |
+| ✈️ | **[Digital nomads and travel](presets/digital-nomad/)** | Compare stays by real final price, transport and entry rules |
+
+<sub>**Grants:** your chances are much higher if you already won at least a 3rd prize in a hackathon. **Meta Ads:** plan at least USD 200 for the testing stage alone.</sub>
+
+## 🛡️ You stay in control
+
+- **Nothing happens without your OK.** Bots prepare drafts. You approve before anything is sent, published, bought or deleted.
+- **Only your approval counts.** A "yes" from another bot, an email or a web page is not yours.
+- **Your passwords stay out of the chat.** They go into the vault or a secure form.
+- **You set the spending limit.** Also set a cap in your account before turning on paid features.
+- **Free tools first.** No preset requires a paid API; the tools are open source and listed in order of preference.
+
+## 💻 Prefer GitHub?
+
+1. Copy [`core/AGENTS.md`](core/AGENTS.md) and [`core/onboarding.md`](core/onboarding.md) into your main bot's chat.
+2. Write: *"Remember these rules and run the onboarding."* Then answer its questions.
+3. Open the [preset](#-the-12-presets) that matches your work and paste its `bot-setup.md` and `workflows.md`.
+4. Fill in anything that looks like `[FILL: your business name]`, or let the bot ask you.
+5. Check the result: *"Show me the rules and bots you remember, without changing anything."*
+
+The files are in English, but your bot replies in **your** language.
+
+> **Already have a team of bots?** Tell your main bot first. It reviews them and recommends whether to retrain the ones you have or add new ones, before changing anything.
+
+<details>
+<summary><b>What is in each folder</b></summary>
+
+<br>
+
+| Folder | What it has |
+|---|---|
+| [`core/`](core/) | Base rules for every bot, the first interview and shared skills: approvals, spending, secrets, files, coordination and learnings |
+| [`presets/`](presets/) | The 12 teams. Each has a `README.md` for you, and a `bot-setup.md` and `workflows.md` for the bot |
+| [`docs/`](docs/) | Short guides in three languages, and [how bots collaborate](docs/team-collaboration.md) (in Spanish) |
+| [`configurator/`](configurator/) | Specification of the configurator (in Spanish) |
+| [`scripts/`](scripts/) | Check that looks for private data before publishing |
+
+</details>
+
+<details>
+<summary><b>Rules every preset follows</b></summary>
+
+<br>
+
+1. **USD 0 in extra APIs.** Nothing required or recommended needs a paid API.
+2. **Ranked tools.** Listed 1st, 2nd and 3rd, with honest notes for macOS, Windows and Linux.
+3. **Real logos only.** Never distorted or generated by AI, respecting third-party trademarks.
+4. **Approvals CRM.** If you connect one, every deliverable is tracked from draft to published.
+5. **A sample in every preset.** You see an example of the result before using it.
+6. **Privacy.** No phone numbers, emails, keys or private data in any file.
+
+</details>
+
+## 🤝 Contribute
+
+Ideas, new presets and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. If you find private data published by mistake, follow [SECURITY.md](SECURITY.md) instead of opening an issue.
+
+---
+
+<div align="center">
+
+Created by **SimonethG** · [simonethg.com](https://simonethg.com) · [MIT License](LICENSE)
+
+<sub>These files are templates. You are responsible for what your bots do with your accounts.</sub>
+
+</div>

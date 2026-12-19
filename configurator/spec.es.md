@@ -5,7 +5,7 @@
 Una página abierta al público en simonethg.com, «Configura tu equipo de bots», donde cualquier persona marca en un checklist las actividades que hace en su día a día o en su negocio. La página le arma, en el navegador, el equipo de bots recomendado y un paquete de archivos `.md` del repo open source, listo para pasarle a Grok Bot.
 
 - **Cero tokens:** todo el cálculo ocurre en el navegador con reglas fijas. No usa IA, no llama a ningún servidor de IA y no gasta créditos de nadie.
-- **Sin cuenta:** no pide registro ni datos personales.
+- **Sin cuenta:** no hace falta registrarse. Para enviar la configuración, la página pide nombre y correo.
 - **Cierre:** al final, la página invita a seguir a SimonethG y a conocer sus cursos de Grok Bot.
 - **Para los cursos:** dentro de los cursos, la misma página sirve como el paso «Es momento de configurar tu equipo de bots».
 - **Para quien ya usa GitHub:** el repo completo queda disponible como open source.
@@ -311,7 +311,7 @@ Pasos que se muestran:
 
 ## 8. Requisitos de la página
 
-- **Privacidad:** no guarda respuestas en servidores; si se guarda algo, solo en el navegador de la persona.
+- **Privacidad:** guarda el nombre, el correo y las áreas elegidas para enviar la configuración, y lo avisa en la página. Quien no quiera dejar sus datos puede usar los archivos del repositorio.
 - **Accesibilidad (WCAG AA):** checklist navegable con teclado, etiquetas claras, contraste suficiente, foco visible y textos legibles en celular.
 - **Celular primero:** la mayoría llega desde el teléfono.
 - **Idiomas:** español primero; después portugués de Brasil e inglés.
