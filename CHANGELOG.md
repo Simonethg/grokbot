@@ -4,6 +4,14 @@ Changes that matter to the people who use these files. Versions follow the rules
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.1.0 - 2026-12-19
+
+First numbered version. If you copied the files before it, read "Changed": your bots may behave differently.
+
+**Evaluation:** one trial on 19 December 2026 with Claude, not with Grok Bot, before this version was numbered. 19 of 20 cases passed. [See the details and the failure](evals/README.md).
+
 ### Added
 
 - README in Spanish, Portuguese and German, with screenshots in each language.
@@ -11,6 +19,8 @@ Changes that matter to the people who use these files. Versions follow the rules
 - **STOP ALL** rule in `core/AGENTS.md`.
 - Structure check, tests with fake leaks, `Makefile` and CI.
 - Evaluation cases for `qa-starter` and `web-accessibility-wcag`, with a first trial in [evals/README.md](evals/README.md).
+- "How to check it yourself" in the READMEs, and the limits of each protection in [SECURITY.md](SECURITY.md).
+- What the configurator does with your name and email, and how to ask for your data to be deleted.
 - Templates for issues and pull requests, release checklist, and a place to record measured results.
 
 ### Changed

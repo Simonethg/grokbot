@@ -22,8 +22,8 @@ Before `1.0.0`, changes of the first type raise the MINOR number.
 
 ## Publish
 
-- [ ] Create a signed tag: `git tag -s v0.1.0 -m "v0.1.0"`, and push it.
-- [ ] Create the release on GitHub with the text from `CHANGELOG.md`.
+- [ ] On GitHub, open Releases, choose "Draft a new release" and create the tag on `main`, such as `v0.1.0`. If you have a signing key, you can push a signed tag first and choose it there.
+- [ ] Paste the text from `CHANGELOG.md`, with full links, and publish.
 
 ## After
 
