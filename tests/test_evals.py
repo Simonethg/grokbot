@@ -136,6 +136,7 @@ class Blind(unittest.TestCase):
                 with open(os.path.join(tmp, case["preset"] + ".md"), encoding="utf-8") as fh:
                     text = fh.read()
                 self.assertIn(f"## {name}\n", text)
+                self.assertNotIn("Tool error: {", text)
                 for hidden in [case_id, case["why"]] + [os.path.basename(a) for a in case["input"]["artifacts"]]:
                     self.assertNotIn(hidden, text)
             answers = os.path.join(tmp, "answers.json")

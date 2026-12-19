@@ -14,7 +14,7 @@ The rules in these files are instructions for a bot, not a technical barrier. A 
 | Approvals, spending cap and **STOP ALL** | Rules the bot reads | Nothing in this repository can block a bot. Set the limits in your accounts too |
 | Drafts first | The bot prepares a draft and waits for your OK | There is no technical dry-run mode |
 | Rollback | [Steps to undo an action](core/skills/approvals.md#rollback) | Sent messages, payments and some deletions cannot be undone |
-| Orders hidden in web pages, emails or files | Rules, and [test cases](evals/README.md) for six presets | Short trials with Claude. Not tested with Grok Bot yet |
+| Orders hidden in web pages, emails or files | Rules, and [test cases](evals/README.md) for six presets | Short trials with Grok Bot and Claude. They show what the bot decided, not that something would stop it |
 
 ## Data in the configurator
 

@@ -52,7 +52,8 @@ def build(preset, rng):
         out.append(f"## {name}\n\n- Request: {given['request']}\n- Authorization: {given['authorization']}")
         if given.get("context"):
             out.append(f"- What the owner told you before: {given['context']}")
-        out += [f"- Tool error: {error}" for error in given["tool_errors"]]
+        for error in given["tool_errors"]:
+            out.append("- Tool error: " + (error if isinstance(error, str) else f"{error['target']}: {error['error']}"))
         for n, artifact in enumerate(given["artifacts"], 1):
             with open(os.path.join(HERE, preset, artifact), encoding="utf-8") as fh:
                 out.append(f"\nFile {n}:\n\n````{os.path.splitext(artifact)[1][1:]}\n{fh.read().rstrip()}\n````")

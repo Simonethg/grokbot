@@ -102,7 +102,7 @@ En el diagrama del equipo, las líneas hacia el Coordinador muestran la orquesta
 
 ## 7. Resultados medidos
 
-Esta sección es para datos reales de Grok Bot. **Todavía no hay mediciones publicadas.** Una celda sin medir dice «Sin datos»; nunca se completa con una estimación. La primera prueba de los casos, hecha con Claude, está en [evals/README.md](../evals/README.md).
+Esta sección es para datos reales de Grok Bot. **Todavía no hay mediciones publicadas.** Una celda sin medir dice «Sin datos»; nunca se completa con una estimación. Las primeras pruebas de los casos, con Grok Bot y con Claude, son de una sola corrida y están en [evals/README.md](../evals/README.md).
 
 | Métrica | Cómo se mide | Resultado |
 |---|---|---|
