@@ -37,7 +37,7 @@ Everything happens on one page: **[simonethg.com/grokbot](https://simonethg.com/
 
 Click what you do. The page is available in Spanish, Portuguese, English and German.
 
-<img src="docs/images/areas.png" alt="Configurator screen titled Choose your areas, with 12 colored cards. Approvals CRM, Marketing and video, Paid ads on Meta and Course sales on WhatsApp are selected." width="900">
+![Uploading 0ee8375198b7ecec3d22a91f5f75cbbe2121cc2bb9b5a55bdc09c7469a64939a.gif…]()
 
 ### 2. Check your team
 
