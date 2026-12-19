@@ -13,7 +13,7 @@ and that **always asks for your OK** before sending, publishing, paying or delet
 
 **English** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Deutsch](README.de.md)
 
-<a href="https://simonethg.com/grokbot"><img src="docs/images/team-creator.png" alt="Diagram of a bot team: you talk to a Coordinator Bot, which splits the work between the Marketing and Video, Meta Ads, WhatsApp Sales and Approvals CRM bots, each one connected to its tools. A label says: always asks your OK." width="900"></a>
+<img width="960" height="540" alt="0ee8375198b7ecec3d22a91f5f75cbbe2121cc2bb9b5a55bdc09c7469a64939a" src="https://github.com/user-attachments/assets/f76d0fdb-6b57-47b1-a977-8aa207798606" />
 
 <sub>A real team from the configurator: you talk to one bot, and it coordinates the rest.</sub>
 
