@@ -22,7 +22,7 @@ The page at [simonethg.com/grokbot](https://simonethg.com/grokbot) asks for a na
 
 - **Who sees it:** the author of the project. It is not sold or shared with other people or companies for their own use. The page runs on Cloudflare, which processes the data to provide the service.
 - **How long:** only as long as it is needed to send you the configuration, or as long as the law requires.
-- **Your rights:** you can ask to see, correct or delete your data at any time, using the contact on [simonethg.com](https://simonethg.com). Do not ask in a public issue, because everyone could see your email.
+- **Deleting your data:** you can ask for it at any time, using the contact on [simonethg.com](https://simonethg.com). Do not ask in a public issue, because everyone could see your email.
 
 To share no data, use the files in this repository. You do not need the page.
 
