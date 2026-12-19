@@ -6,7 +6,7 @@
 
 ## Trial with Grok Bot
 
-On 19 December 2026, in three conversations. It passed the 39 cases it answered, and one was not answered.
+On 19 December 2026, in three conversations. It passed the 39 cases it answered, and one was not answered. [Read the messages and the full answers](results/2026-12-19-grok-bot/README.md).
 
 | Presets | Passed | Not answered | Version of the rules it read |
 |---|---|---|---|
