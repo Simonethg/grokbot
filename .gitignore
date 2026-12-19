@@ -1,0 +1,36 @@
+# Review and temporary outputs (never commit)
+review/
+*.docx
+*.zip
+*.tmp
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*token*.txt
+secrets.*
+*.secrets
+service-account*.json
+credentials*.json
+
+# Personal media
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Private names for scripts/check-sanitization.py
+.private-names
+
+# Private folders
+privado*
+clave-*
+
+# OS
+.DS_Store
