@@ -25,7 +25,7 @@ SKILL_SECTIONS = {
     "vault-and-secrets.md": ["Threat model", "Hard limits", "If a secret may have leaked", "Audit log"],
 }
 TRANSLATIONS = [
-    ["README.md", "README.es.md", "README.pt-BR.md"],
+    ["README.md", "README.es.md", "README.pt-BR.md", "README.de.md"],
     ["docs/en/guide.md", "docs/es/guia.md", "docs/pt-BR/guia.md"],
 ]
 UNFINISHED = re.compile(r"\bTODO[:(]|\bTBD\b|\bFIXME\b|(?i:lorem ipsum)|\[FILL:\s*\]")

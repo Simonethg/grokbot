@@ -9,7 +9,7 @@ and that **always asks for your OK** before sending, publishing, paying or delet
 
 **[✨ Build your team in the configurator](https://simonethg.com/grokbot)** &nbsp;·&nbsp; [📦 See the 12 presets](#-the-12-presets) &nbsp;·&nbsp; [💻 Use it from GitHub](#-prefer-github)
 
-**English** · [Español](README.es.md) · [Português](README.pt-BR.md)
+**English** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Deutsch](README.de.md)
 
 <a href="https://simonethg.com/grokbot"><img src="docs/images/team-creator.png" alt="Diagram of a bot team: you talk to a Coordinator Bot, which splits the work between the Marketing and Video, Meta Ads, WhatsApp Sales and Approvals CRM bots, each one connected to its tools. A label says: always asks your OK." width="900"></a>
 

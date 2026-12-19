@@ -9,7 +9,7 @@ y que **siempre te pide el OK** antes de enviar, publicar, pagar o borrar.
 
 **[✨ Armá tu equipo en el configurador](https://simonethg.com/grokbot)** &nbsp;·&nbsp; [📦 Ver los 12 presets](#-los-12-presets) &nbsp;·&nbsp; [💻 Usarlo desde GitHub](#-preferís-github)
 
-[English](README.md) · **Español** · [Português](README.pt-BR.md)
+[English](README.md) · **Español** · [Português](README.pt-BR.md) · [Deutsch](README.de.md)
 
 <a href="https://simonethg.com/grokbot"><img src="docs/images/es/team-creator.png" alt="Diagrama de un equipo de bots: vos hablás con un Bot Coordinador, que reparte el trabajo entre los bots de Marketing y Video, Anuncios en Meta, Ventas por WhatsApp y CRM de Aprobaciones, cada uno conectado a sus herramientas. Una etiqueta dice: siempre pide tu OK." width="900"></a>
 
