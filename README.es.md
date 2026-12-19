@@ -2,6 +2,8 @@
 
 # Grok Bot open configs
 
+[![CI](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml)
+
 ### Tu propio equipo de bots con IA, listo para copiar y pegar.
 
 Elegí lo que hacés todos los días. Recibí un equipo de bots que ya sabe cómo trabajar<br>
@@ -102,6 +104,16 @@ Un preset es un equipo ya armado para un tipo de trabajo. Abrí uno para ver sus
 - **Tus contraseñas no van al chat.** Se guardan en la bóveda o en un formulario seguro.
 - **Vos ponés el límite de gasto.** Configurá también un tope en tu cuenta antes de activar funciones pagas.
 - **Primero, herramientas gratis.** Ningún preset exige una API paga; las herramientas son open source y están en orden de preferencia.
+
+### Cómo comprobarlo
+
+| Lo que decimos | Dónde verlo |
+|---|---|
+| Los bots preguntan antes de actuar, y puedes frenarlos a todos | [Aprobaciones](core/skills/approvals.md) y [reglas básicas](core/AGENTS.md) |
+| Se revisa que los archivos no tengan datos privados ni claves | [Revisión automática](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml) en cada cambio, [probada con fugas falsas](tests/test_sanitization.py) |
+| No obedecen órdenes escondidas en una página web | [Casos de prueba y primera prueba](evals/README.md), incluido el que falló |
+
+Estas reglas son instrucciones, no un candado: un bot puede equivocarse. [Mira los límites y qué pasa con tus datos](SECURITY.md) (en inglés).
 
 ## 💻 ¿Preferís GitHub?
 

@@ -2,6 +2,8 @@
 
 # Grok Bot open configs
 
+[![CI](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml)
+
 ### Dein eigenes Team aus KI-Bots, fertig zum Kopieren und Einfügen.
 
 Wähle aus, was du jeden Tag machst. Du bekommst ein Bot-Team, das schon weiß, wie es arbeiten soll,<br>
@@ -102,6 +104,16 @@ Ein Preset ist ein fertiges Team für eine bestimmte Art von Arbeit. Öffne eine
 - **Deine Passwörter gehören nicht in den Chat.** Sie kommen in den Tresor oder in ein sicheres Formular.
 - **Du bestimmst das Ausgabenlimit.** Lege auch in deinem Konto ein Limit fest, bevor du kostenpflichtige Funktionen aktivierst.
 - **Kostenlose Tools zuerst.** Kein Preset verlangt eine kostenpflichtige API; die Tools sind Open Source und nach Empfehlung sortiert.
+
+### So kannst du es prüfen
+
+| Was wir sagen | Wo du es siehst |
+|---|---|
+| Die Bots fragen, bevor sie handeln, und du kannst alle stoppen | [Freigaben](core/skills/approvals.md) und [Grundregeln](core/AGENTS.md) |
+| Die Dateien werden auf private Daten und Schlüssel geprüft | [Automatische Prüfung](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml) bei jeder Änderung, [mit erfundenen Datenlecks getestet](tests/test_sanitization.py) |
+| Versteckte Befehle auf einer Website werden nicht befolgt | [Testfälle und erster Versuch](evals/README.md), auch der fehlgeschlagene Fall |
+
+Diese Regeln sind Anweisungen, kein Schloss: Ein Bot kann Fehler machen. [Hier stehen die Grenzen und was mit deinen Daten passiert](SECURITY.md) (auf Englisch).
 
 ## 💻 Lieber GitHub?
 

@@ -6,6 +6,22 @@ This repository contains plain Markdown configuration files, and scripts and tes
 
 The rules in these files are instructions for a bot, not a technical barrier. A bot can misread them or be tricked. The real limits are the ones in your accounts: spending caps, app permissions and "Ask first" settings.
 
+## What is enforced and what is not
+
+| Protection | How it works | Limit |
+|---|---|---|
+| Private data and keys in this repository | A script and gitleaks check every change in CI | They only find patterns they know, and do not read images |
+| Approvals, spending cap and **STOP ALL** | Rules the bot reads | Nothing in this repository can block a bot. Set the limits in your accounts too |
+| Drafts first | The bot prepares a draft and waits for your OK | There is no technical dry-run mode |
+| Rollback | [Steps to undo an action](core/skills/approvals.md#rollback) | Sent messages, payments and some deletions cannot be undone |
+| Orders hidden in web pages, emails or files | Rules, and [test cases](evals/README.md) for two presets | One trial with Claude. Not tested with Grok Bot yet |
+
+## Data in the configurator
+
+The page at [simonethg.com/grokbot](https://simonethg.com/grokbot) asks for a name and an email to send the configuration, and stores them with the areas you chose. It is a separate service, and its code is not in this repository, so the checks above do not cover it.
+
+To share no data, use the files in this repository. You do not need the page.
+
 ## Reporting a problem
 
 Please report privately:

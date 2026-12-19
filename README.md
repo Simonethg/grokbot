@@ -2,6 +2,8 @@
 
 # Grok Bot open configs
 
+[![CI](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml)
+
 ### Your own team of AI bots, ready to copy and paste.
 
 Pick what you do every day. Get a team of bots that already knows how to work,<br>
@@ -102,6 +104,16 @@ A preset is a ready-made team for one type of work. Open one to see its bots, it
 - **Your passwords stay out of the chat.** They go into the vault or a secure form.
 - **You set the spending limit.** Also set a cap in your account before turning on paid features.
 - **Free tools first.** No preset requires a paid API; the tools are open source and listed in order of preference.
+
+### How to check it yourself
+
+| What we say | Where to see it |
+|---|---|
+| Bots ask before they act, and you can stop them all | [Approvals](core/skills/approvals.md) and [basic rules](core/AGENTS.md) |
+| Files are checked for private data and keys | [Automatic checks](https://github.com/Simonethg/grokbot/actions/workflows/ci.yml) on every change, [tested with fake leaks](tests/test_sanitization.py) |
+| Orders hidden in a web page are not obeyed | [Test cases and the first trial](evals/README.md), including the one that failed |
+
+These rules are instructions, not a lock: a bot can make mistakes. [See the limits and what happens with your data](SECURITY.md).
 
 ## 💻 Prefer GitHub?
 
