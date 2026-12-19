@@ -139,7 +139,7 @@ Os arquivos estão em inglês, mas seu bot responde no **seu** idioma.
 | [`docs/`](docs/) | Guias curtos em três idiomas (o [guia em português](docs/pt-BR/guia.md)) e [como os bots colaboram](docs/team-collaboration.md) (em espanhol) |
 | [`configurator/`](configurator/) | Especificação do configurador (em espanhol) |
 | [`scripts/`](scripts/) | Verificação que procura dados privados antes de publicar |
-| [`evals/`](evals/) | Casos para testar como um bot se comporta com dois dos presets (em inglês) |
+| [`evals/`](evals/) | Casos para testar como um bot se comporta com seis dos presets (em inglês) |
 
 </details>
 

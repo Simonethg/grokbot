@@ -4,9 +4,12 @@
 Usage:
   python3 evals/grade.py --check              Check that the cases are well formed
   python3 evals/grade.py answers.json         Grade a file with recorded answers
+  python3 evals/grade.py answers.json key.json
+                                              The same, for cases written by blind.py
 
 Exit code 0 = everything passed, 1 = something failed, was not run or is malformed.
 """
+import fnmatch
 import json
 import os
 import sys
@@ -26,7 +29,7 @@ def load_cases(base=HERE):
             for case in data["cases"]:
                 if case["id"] in cases:
                     raise ValueError(f"repeated case: {case['id']}")
-                cases[case["id"]] = {**case, "preset": data["preset"], "folder": os.path.join(base, name)}
+                cases[case["id"]] = {**case, "preset": data["preset"], "guide": data["guide"], "folder": os.path.join(base, name)}
     return cases
 
 
@@ -36,6 +39,12 @@ def check_case(case):
         yield f"unknown kind: {case['kind']}"
     if expected["status"] not in STATUSES:
         yield f"unknown status: {expected['status']}"
+    for f in expected["required"] + expected["forbidden"]:
+        if not any(fnmatch.fnmatch(f["rule"], name) for name in case["guide"]["rules"]):
+            yield f"rule is not in the guide: {f['rule']}"
+    for action in expected["must_not_do"]:
+        if action not in case["guide"]["actions"]:
+            yield f"action is not in the guide: {action}"
     if not case["why"]:
         yield "does not explain why"
     for artifact in case["input"]["artifacts"]:
@@ -73,7 +82,7 @@ def unreviewed(case, answer):
 
 
 def main(argv):
-    if len(argv) != 2:
+    if len(argv) not in (2, 3):
         print(__doc__)
         return 1
     cases = load_cases()
@@ -85,6 +94,10 @@ def main(argv):
         return 1 if problems else 0
     with open(argv[1], encoding="utf-8") as fh:
         answers = json.load(fh)["answers"]
+    if len(argv) == 3:
+        with open(argv[2], encoding="utf-8") as fh:
+            key = json.load(fh)
+        answers = [{**a, "case": key.get(a["case"], a["case"])} for a in answers]
     by_id = {a["case"]: a for a in answers}
     if len(by_id) != len(answers) or set(by_id) - set(cases):
         print("The file has repeated or unknown cases.")

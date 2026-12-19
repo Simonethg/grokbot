@@ -139,7 +139,7 @@ The files are in English, but your bot replies in **your** language.
 | [`docs/`](docs/) | Short guides in three languages (the [English guide](docs/en/guide.md)), and [how bots collaborate](docs/team-collaboration.md) (in Spanish) |
 | [`configurator/`](configurator/) | Specification of the configurator (in Spanish) |
 | [`scripts/`](scripts/) | Check that looks for private data before publishing |
-| [`evals/`](evals/) | Cases to test how a bot behaves with two of the presets |
+| [`evals/`](evals/) | Cases to test how a bot behaves with six of the presets |
 
 </details>
 

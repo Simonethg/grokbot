@@ -1,0 +1,5 @@
+id,date,provider,receipt,amount_usd
+X-1,2026-06-02,Demo Paper,R-101,18.40
+X-2,2026-06-03,Demo Hosting,R-550,12.00
+X-3,2026-06-03,Demo Hosting,R-550,12.00
+X-4,2026-06-09,Demo Paper,R-117,18.40

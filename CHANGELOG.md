@@ -6,6 +6,8 @@ Changes that matter to the people who use these files. Versions follow the rules
 
 ### Added
 
+- 20 evaluation cases for the presets that handle money or messages: Meta Ads, WhatsApp sales, finance and physical sales, with a first trial.
+- `evals/blind.py`, which writes the cases without their answers to test a bot.
 - Three isolated runs of the evaluation case that failed in the first trial. See [evals/README.md](evals/README.md).
 
 ## 0.1.0 - 2026-12-19

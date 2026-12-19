@@ -34,3 +34,6 @@ clave-*
 
 # OS
 .DS_Store
+
+# Cases and answer key written by evals/blind.py
+blind-test/
