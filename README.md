@@ -9,7 +9,7 @@ and that **always asks for your OK** before sending, publishing, paying or delet
 
 **[✨ Build your team in the configurator](https://simonethg.com/grokbot)** &nbsp;·&nbsp; [📦 See the 12 presets](#-the-12-presets) &nbsp;·&nbsp; [💻 Use it from GitHub](#-prefer-github)
 
-[English](docs/en/guide.md) · [Español](docs/es/guia.md) · [Português](docs/pt-BR/guia.md)
+**English** · [Español](README.es.md) · [Português](README.pt-BR.md)
 
 <a href="https://simonethg.com/grokbot"><img src="docs/images/team-creator.png" alt="Diagram of a bot team: you talk to a Coordinator Bot, which splits the work between the Marketing and Video, Meta Ads, WhatsApp Sales and Approvals CRM bots, each one connected to its tools. A label says: always asks your OK." width="900"></a>
 
@@ -124,7 +124,7 @@ The files are in English, but your bot replies in **your** language.
 |---|---|
 | [`core/`](core/) | Base rules for every bot, the first interview and shared skills: approvals, spending, secrets, files, coordination and learnings |
 | [`presets/`](presets/) | The 12 teams. Each has a `README.md` for you, and a `bot-setup.md` and `workflows.md` for the bot |
-| [`docs/`](docs/) | Short guides in three languages, and [how bots collaborate](docs/team-collaboration.md) (in Spanish) |
+| [`docs/`](docs/) | Short guides in three languages (the [English guide](docs/en/guide.md)), and [how bots collaborate](docs/team-collaboration.md) (in Spanish) |
 | [`configurator/`](configurator/) | Specification of the configurator (in Spanish) |
 | [`scripts/`](scripts/) | Check that looks for private data before publishing |
 
