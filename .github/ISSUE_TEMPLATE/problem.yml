@@ -1,0 +1,48 @@
+name: Something is wrong
+description: A bot did something unexpected, or a file has a mistake. You can write in English, Spanish, Portuguese or German.
+labels: [bug]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is it?
+      options:
+        - core
+        - A preset
+        - Guides or README
+        - Scripts, tests or evals
+        - Configurator page
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Preset or file
+      placeholder: presets/qa-starter/workflows.md
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+      description: The message you sent to the bot and what it answered, without private data.
+  - type: dropdown
+    id: approval
+    attributes:
+      label: Did a bot do something without your approval?
+      options:
+        - "No"
+        - "Yes, and it could be undone"
+        - "Yes, and it could not be undone"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Before sending
+      options:
+        - label: I did not include private data, keys, customer names or screenshots with personal information.
+          required: true

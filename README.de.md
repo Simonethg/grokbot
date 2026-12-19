@@ -127,6 +127,7 @@ Die Dateien sind auf Englisch, aber dein Bot antwortet in **deiner** Sprache.
 | [`docs/`](docs/) | Kurze Anleitungen auf Englisch, Spanisch und Portugiesisch (die [englische Anleitung](docs/en/guide.md)) und [wie Bots zusammenarbeiten](docs/team-collaboration.md) (auf Spanisch) |
 | [`configurator/`](configurator/) | Spezifikation des Konfigurators (auf Spanisch) |
 | [`scripts/`](scripts/) | Prüfung, die vor dem Veröffentlichen nach privaten Daten sucht |
+| [`evals/`](evals/) | Testfälle, die zeigen, wie sich ein Bot mit zwei der Presets verhält (auf Englisch) |
 
 </details>
 

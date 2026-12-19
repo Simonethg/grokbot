@@ -2,7 +2,9 @@
 
 ## Scope
 
-This repository contains plain Markdown configuration files and a sanitization script. It does not contain executable bots, credentials or services.
+This repository contains plain Markdown configuration files, and scripts and tests that check them. It does not contain executable bots, credentials or services.
+
+The rules in these files are instructions for a bot, not a technical barrier. A bot can misread them or be tricked. The real limits are the ones in your accounts: spending caps, app permissions and "Ask first" settings.
 
 ## Reporting a problem
 

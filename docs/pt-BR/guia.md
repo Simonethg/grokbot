@@ -4,7 +4,7 @@ Este repositório tem configurações prontas para montar sua equipe de bots com
 
 ## Se você não entende nada de sistemas
 
-Acesse o configurador: **https://simonethg.com/grokbot**. Marque o que você faz no dia a dia e a página monta sua equipe de bots e seus arquivos, sem custo e sem usar IA.
+Acesse o configurador: **https://simonethg.com/grokbot**. Marque o que você faz no dia a dia e a página monta sua equipe de bots e seus arquivos, sem custo e sem usar IA. Para enviá-los, ela pede seu nome e e-mail e os guarda. Se preferir não informar, use os arquivos deste repositório.
 
 Repositório: https://github.com/Simonethg/grokbot
 

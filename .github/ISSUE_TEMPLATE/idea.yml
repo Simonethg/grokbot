@@ -1,0 +1,31 @@
+name: Idea, preset or translation
+description: Propose something new. You can write in English, Spanish, Portuguese or German.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is it for, and what problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you propose?
+      description: For a preset, list the bots, what each one does and what it never does without approval.
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to make it?
+      options:
+        - "Yes, I can open a pull request"
+        - "I can test it"
+        - "No, I am only suggesting it"
+  - type: checkboxes
+    attributes:
+      label: Before sending
+      options:
+        - label: I did not include private data, keys, customer names or screenshots with personal information.
+          required: true

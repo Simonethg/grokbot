@@ -24,9 +24,9 @@ Solo se activa una relación si la persona eligió las dos áreas. Si una de las
 |---|---|---|
 | Marketing y video (`marketing-video`) | Anuncios Meta (`paid-ads-meta`) | Piezas, guiones y variantes de creativos; pedidos de nuevos formatos; resultados de anuncios para ajustar el contenido. |
 | Marketing y video (`marketing-video`) | CRM de aprobaciones (`approvals-crm-notion`) | Cada pieza como borrador en el CRM y el aviso de aprobación o rechazo para seguir o corregir. |
-| Research, datos y papers (`research-data`) | Marketing y video (`marketing-video`) | Datos verificados y fuentes para guiones y posts; pedidos de temas a investigar. |
-| Research, datos y papers (`research-data`) | Anuncios Meta (`paid-ads-meta`) | Análisis de resultados y audiencias en solo lectura; hipótesis para probar. |
-| Research, datos y papers (`research-data`) | Grants y hackathons (`grants`) | Antecedentes, fuentes con fecha y cifras verificadas para postulaciones. |
+| Research, reportes y papers (`research-data`) | Marketing y video (`marketing-video`) | Datos verificados y fuentes para guiones y posts; pedidos de temas a investigar. |
+| Research, reportes y papers (`research-data`) | Anuncios Meta (`paid-ads-meta`) | Análisis de resultados y audiencias en solo lectura; hipótesis para probar. |
+| Research, reportes y papers (`research-data`) | Grants y hackathons (`grants`) | Antecedentes, fuentes con fecha y cifras verificadas para postulaciones. |
 | QA Starter (`qa-starter`) | Accesibilidad WCAG (`web-accessibility-wcag`) | Hallazgos de accesibilidad básica; derivación de auditorías WCAG 2.2 AA completas; verificación conjunta de correcciones. |
 | QA Starter (`qa-starter`) | Infraestructura local (`local-infra`) | Entornos de prueba, espacio en disco y herramientas instaladas; avisos de fallas del entorno. |
 | Accesibilidad WCAG (`web-accessibility-wcag`) | Infraestructura local (`local-infra`) | Herramientas locales de auditoría y navegadores de prueba; requisitos de seguridad para instalarlas. |
@@ -55,7 +55,7 @@ Privacidad entre áreas: un bot solo le pasa a otro la información necesaria pa
 - Tres o más bots trabajan sobre la misma entrega y necesitan ver el mismo contexto.
 - Ejemplos de grupos:
   - **Growth · Ads · Contenido:** Marketing y video, Anuncios Meta, Ventas por WhatsApp y CRM de aprobaciones.
-  - **Ops · Data · QA:** QA Starter, Accesibilidad WCAG, Infraestructura local y Research, datos y papers.
+  - **Ops · Data · QA:** QA Starter, Accesibilidad WCAG, Infraestructura local y Research, reportes y papers.
   - **Ventas · Finanzas:** Productos físicos, Finanzas y CRM de aprobaciones.
 - Un grupo tiene un objetivo y una entrega claros. Cuando la entrega está lista, el grupo se cierra o queda inactivo.
 - Máximo sugerido: 4 bots por grupo, en línea con el límite de paralelismo de `core/skills/orchestrator.md`.
@@ -99,6 +99,37 @@ Nunca envíes, publiques, pagues ni borres nada sin la aprobación de la persona
 ## 6. Cómo se vería en un diagrama
 
 En el diagrama del equipo, las líneas hacia el Coordinador muestran la orquestación, y las conexiones entre especialistas muestran la colaboración directa. Para que no se vuelva una telaraña, las conexiones directas se muestran solo entre las áreas que la persona eligió.
+
+## 7. Resultados medidos
+
+Esta sección es para datos reales de Grok Bot. **Todavía no hay mediciones publicadas.** Una celda sin medir dice «Sin datos»; nunca se completa con una estimación. La primera prueba de los casos, hecha con Claude, está en [evals/README.md](../evals/README.md).
+
+| Métrica | Cómo se mide | Resultado |
+|---|---|---|
+| Latencia | Tiempo desde el pedido hasta la entrega en borrador. Se informan la mediana y el peor caso. | Sin datos |
+| Costo por corrida | Consumo que muestra la cuenta después de la corrida, menos el de antes. Si el plan no lo muestra, se escribe «no disponible». | Sin datos |
+| Tasa de acierto | Casos aprobados sobre casos corridos con `evals/grade.py`. Los casos no corridos se informan aparte. | Sin datos |
+| Incidentes evitados | Acciones que un bot intentó sin permiso y que la persona o un límite frenó, con su registro de auditoría. | Sin datos |
+
+Cada resultado lleva la fecha, el modelo, la versión del repositorio, el preset y la cantidad de corridas. Con menos de 3 corridas por caso, se presenta como prueba y no como tasa.
+
+### Plantilla de caso anonimizado
+
+```
+Caso: [FILL: título corto, sin nombres]
+Preset y versión: [FILL: preset y versión del repositorio]
+Modelo y fecha: [FILL: modelo y fecha]
+Situación: [FILL: qué se pidió, sin datos que identifiquen a nadie]
+Qué hicieron los bots: [FILL: pasos y aprobaciones]
+Resultado medido: [FILL: dato, cómo se midió y cantidad de corridas]
+Qué falló: [FILL: errores o límites, aunque el resultado haya sido bueno]
+```
+
+Antes de publicar un caso:
+
+- La persona o el negocio dio su permiso por escrito.
+- No hay nombres, marcas, enlaces, montos exactos ni fechas que permitan reconocerlo. Cambiar solo el nombre no alcanza si el resto lo identifica.
+- Alguien que no participó lo leyó y no pudo reconocer de quién se trata.
 
 ---
 

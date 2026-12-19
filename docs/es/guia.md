@@ -4,7 +4,7 @@ Este repositorio tiene configuraciones listas para armar tu equipo de bots con G
 
 ## Si no sabes nada de sistemas
 
-Entra en el configurador: **https://simonethg.com/grokbot**. Marca lo que haces en tu día a día y la página te arma tu equipo de bots y tus archivos, sin costo y sin usar IA.
+Entra en el configurador: **https://simonethg.com/grokbot**. Marca lo que haces en tu día a día y la página te arma tu equipo de bots y tus archivos, sin costo y sin usar IA. Para enviártelos, te pide nombre y correo y los guarda. Si prefieres no dejarlos, usa los archivos de este repositorio.
 
 Repositorio: https://github.com/Simonethg/grokbot
 

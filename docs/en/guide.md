@@ -4,7 +4,7 @@ This repository has ready-made configurations to set up your team of bots with G
 
 ## If you are not technical
 
-Go to the configurator: **https://simonethg.com/grokbot**. Check what you do in your day-to-day work, and the page builds your bot team and your files, at no cost and without using AI.
+Go to the configurator: **https://simonethg.com/grokbot**. Check what you do in your day-to-day work, and the page builds your bot team and your files, at no cost and without using AI. To send them to you, it asks for your name and email and stores them. If you prefer not to share them, use the files in this repository.
 
 Repository: https://github.com/Simonethg/grokbot
 

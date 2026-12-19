@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private data or a security problem
+    url: https://github.com/Simonethg/grokbot/security/advisories/new
+    about: Do not open a public issue. Report it privately here.

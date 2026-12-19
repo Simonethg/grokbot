@@ -93,7 +93,7 @@ A preset is a ready-made team for one type of work. Open one to see its bots, it
 | 📷 | **[Physical products](presets/physical-sales-marketplace/)** | Listings, product photos, stock and scam alerts |
 | ✈️ | **[Digital nomads and travel](presets/digital-nomad/)** | Compare stays by real final price, transport and entry rules |
 
-<sub>**Grants:** your chances are much higher if you already won at least a 3rd prize in a hackathon. **Meta Ads:** plan at least USD 200 for the testing stage alone.</sub>
+**Grants:** your chances are much higher if you already won at least a 3rd prize in a hackathon. **Meta Ads:** plan at least USD 200 for the testing stage alone.
 
 ## 🛡️ You stay in control
 
@@ -127,6 +127,7 @@ The files are in English, but your bot replies in **your** language.
 | [`docs/`](docs/) | Short guides in three languages (the [English guide](docs/en/guide.md)), and [how bots collaborate](docs/team-collaboration.md) (in Spanish) |
 | [`configurator/`](configurator/) | Specification of the configurator (in Spanish) |
 | [`scripts/`](scripts/) | Check that looks for private data before publishing |
+| [`evals/`](evals/) | Cases to test how a bot behaves with two of the presets |
 
 </details>
 
